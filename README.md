@@ -85,7 +85,8 @@ one tar file per match (75–155 MB each):
 - **The referee's replay bundle.** Each archive also holds a copy of the referee and scoring source used to replay
   the match. That code belongs to the lab's private server repository and is left out, together with the file list
   of that repository.
-- **Match 7.** Its archive is on the rig host, which was offline when this was put together. It will be added.
+- **Match 7.** The detailed logs and team code for the hardware-rig final are not available at this time. The
+  match page has the result as recorded.
 - **Practice matches.** Only official matches are here.
 
 ## Times and positions

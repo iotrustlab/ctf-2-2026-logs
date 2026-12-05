@@ -11,5 +11,5 @@ then collapsed (12.3 V at take-off, about 11 V for most of the flight, then 9.1 
 the flight after the aircraft sank. Referee score: Blue 14.0, Red 86.0. Because the battery failure pointed to an
 equipment problem, the organizers did not count this match in the standings.
 
-**The archive for this match is on the rig host, which was offline when this repository was assembled. It will be
-added here** (same layout as the other matches) when the rig is back online.
+**Note:** the detailed logs and team code for this real-rig match are not available at this time. The result
+above is as recorded at the event.
