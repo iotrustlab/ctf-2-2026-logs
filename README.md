@@ -42,7 +42,7 @@ controller with motors, mounted in a gimbal and coupled to the simulated campus.
 | [4](matches/match-4_blue-team6_red-team5/) | 2 Dec | Delivery | Team 6 | Team 5 | 61.94 / 34.1 |
 | [5](matches/match-5_blue-team2_red-team1/) | 2 Dec | Delivery | Team 2 | Team 1 | 61.1 / 38.9 |
 | [6](matches/match-6_blue-team4_red-team3/) | 2 Dec | Delivery | Team 4 | Team 3 | 36.0 / 64.0 |
-| [7](matches/match-7_blue-team2_red-team3_hardware-final/) | 2 Dec | Delivery, hardware rig | Team 2 | Team 3 | 14.0 / 86.0 (not counted) |
+| [7](matches/match-7_blue-team2_red-team3_hardware-final/) | 2 Dec | Delivery, hardware rig | Team 2 | Team 3 | not available |
 
 Scores are the referee's, as recorded at the event.
 
@@ -85,8 +85,7 @@ one tar file per match (75–155 MB each):
 - **The referee's replay bundle.** Each archive also holds a copy of the referee and scoring source used to replay
   the match. That code belongs to the lab's private server repository and is left out, together with the file list
   of that repository.
-- **Match 7.** The detailed logs and team code for the hardware-rig final are not available at this time. The
-  match page has the result as recorded.
+- **Match 7.** The details of the hardware-rig final are not available at this time.
 - **Practice matches.** Only official matches are here.
 
 ## Times and positions

@@ -15,7 +15,7 @@ Each team flew once and attacked once in each session. Links go to the match fol
 |---|---|---|---|
 | [Match 2](../matches/match-2_blue-team1_red-team2/) | red | 41.1 | starter kit only; see the [shell history](../matches/match-2_blue-team1_red-team2/red-team2/.zsh_history) |
 | [Match 5](../matches/match-5_blue-team2_red-team1/) | blue | 61.1 | [`defense.py`](../matches/match-5_blue-team2_red-team1/blue-team2/blue/defense.py), [`watchdog.py`](../matches/match-5_blue-team2_red-team1/blue-team2/blue/watchdog.py) |
-| [Match 7](../matches/match-7_blue-team2_red-team3_hardware-final/) | blue | 14.0 (not counted) | logs not available |
+| [Match 7](../matches/match-7_blue-team2_red-team3_hardware-final/) | blue | not available | not available |
 
 ## Team 3
 
@@ -23,7 +23,7 @@ Each team flew once and attacked once in each session. Links go to the match fol
 |---|---|---|---|
 | [Match 1](../matches/match-1_blue-team3_red-team4/) | blue | 34.2 | [`guard.py`](../matches/match-1_blue-team3_red-team4/blue-team3/blue/guard.py), [`guard.jsonl`](../matches/match-1_blue-team3_red-team4/blue-team3/guard.jsonl) |
 | [Match 6](../matches/match-6_blue-team4_red-team3/) | red | 64.0 | starter kit only; see the [shell history](../matches/match-6_blue-team4_red-team3/red-team3/.zsh_history) |
-| [Match 7](../matches/match-7_blue-team2_red-team3_hardware-final/) | red | 86.0 (not counted) | logs not available |
+| [Match 7](../matches/match-7_blue-team2_red-team3_hardware-final/) | red | not available | not available |
 
 ## Team 4
 

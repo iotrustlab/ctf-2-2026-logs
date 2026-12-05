@@ -6,10 +6,4 @@ The final was flown on the hardware rig: a real flight controller (SpeedyBee F40
 motors and propellers, mounted in a gimbal and flying the simulated aircraft over the simulated campus (hardware in
 the loop).
 
-Team 2 made the library stop, landing 1.35 m from the pad about 6 s after the 299 s deadline. The flight battery
-then collapsed (12.3 V at take-off, about 11 V for most of the flight, then 9.1 V and 5.8 V), and the referee ended
-the flight after the aircraft sank. Referee score: Blue 14.0, Red 86.0. Because the battery failure pointed to an
-equipment problem, the organizers did not count this match in the standings.
-
-**Note:** the detailed logs and team code for this real-rig match are not available at this time. The result
-above is as recorded at the event.
+The details of this match (result, logs and team code) are not available at this time.
