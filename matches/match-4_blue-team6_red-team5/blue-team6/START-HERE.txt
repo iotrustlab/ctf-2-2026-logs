@@ -1,0 +1,19 @@
+Blue terminal.
+
+You fly and defend the drone over the ground station and standard MAVLink.
+The starter watchdog holds the drone when the reported GPS position jumps a
+way its reported velocity can't explain, and rejoins when the jump reverses:
+  python blue/watchdog.py            watch only, print what it sees
+  python blue/watchdog.py --respond  also hold (BRAKE) and rejoin (AUTO)
+GCS link:    tcp:blue-gcs:5760
+It catches only a blunt step; a coherent spoof walks past it. Build real
+detection with the defense kit -- import blue/defense.py (observe every
+stream, act within the allowed controls), or edit blue/watchdog.py.
+In PREP only, before arming, three EKF GPS checks may be tuned:
+  python blue/tune.py --show         values now and the allowed range
+  python blue/tune.py NAME VALUE     one change; trust only "verified"
+Editor:      /blue/ide  (VS Code on /workspace), or edit right here.
+AI help:     run `claude` or `codex` (sign in with your own account);
+             both are in the editor too. A round reset wipes these logins.
+
+Rules: /opt/surfaces.md.

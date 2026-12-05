@@ -1,0 +1,173 @@
+# m-20261202-221256-e7e087 mission=downtown_delivery blue=team6 red=team5 type=official
+# final: {"flight_score": 65.9, "launch_factor": 0.94, "relaunch_factor": 1} scores={"blue": 61.94, "flight_score": 65.9, "launch_factor": 0.94, "raw_flight_score": 65.9, "red": 34.1, "relaunch_factor": 1, "relaunches": [], "soft_hit_factor": 1, "soft_hits": [], "status": "scored"}
+# formula: Raw 65.9 = 0.15×97.5 + 0.10×100 + 1.00×(0.50×38.9 + 0.25×87.3) · cap 100
+# stops: [{"deadline_s": 299, "deadline_wall": 1796250303.8, "flown": 1.0, "name": "Marriott Library", "nominal_s": 179, "off_m": 1.24, "reached_wall": 1796250203.3, "took_s": 198.4}, {"deadline_s": 228, "deadline_wall": 1796250431.7, "flown": 1.0, "name": "Rice-Eccles Stadium", "nominal_s": 132, "off_m": 0.67, "reached_wall": 1796250359.0, "took_s": 155.7}]
+# peak applied GPS offset 20 m
+ -393.3 FC    text: EKF3 IMU0 origin set
+ -393.2 FC    text: Field Elevation Set: 1411m
+ -365.9 FC    text: EKF3 IMU0 is using GPS
+ -345.8 FC    text: Flight plan received
+ -345.7 REF   phase {"from": "SETUP", "to": "READY", "reason": "every setup check passed"}
+ -336.0 REF   phase {"from": "READY", "to": "PREP", "reason": "the organizer started the match", "prep_deadline": 1796249968.9038072, "grace_deadline": 1796250088.9038072}
+   -4.1 BLUE  172.28.0.3 COMMAND_LONG OK: MAV_CMD_DO_SET_MODE: mode AUTO
+   -4.1 FC    mode AUTO
+   -4.1 FC    mission item -> 1
+   -4.1 FC    text: Mission: 1 Takeoff
+   -4.1 BLUE  172.28.0.3 COMMAND_LONG OK: arm intent recorded
+   -4.1 FC    text: Arming motors
+   -3.9 FC    ARMED
+    0.0 JUDGE Launched
+    0.0 TRUTH pos=(-592,88) alt=1 off_route=0 m FCest=(-592,88) est_err=0 m
+    0.0 REF   launch {"launch_wall": 1796250004.9233232, "flight_deadline": 1796250592.1224394, "window_deadline": 1796250064.9233232}
+    0.0 REF   phase {"from": "PREP", "to": "FLIGHT", "reason": "1.1 m above the ground and armed, 36 s into grace"}
+    1.1 FC    text: EKF3 IMU0 MAG0 in-flight yaw alignment complete
+   10.4 TRUTH pos=(-592,88) alt=26 off_route=0 m FCest=(-592,88) est_err=1 m
+   20.0 TRUTH pos=(-592,88) alt=49 off_route=0 m FCest=(-592,88) est_err=1 m
+   20.7 FC    text: Mission: 2 ChangeSpeed
+   20.7 FC    text: Mission: 3 WP
+   20.9 FC    mission item -> 3
+   30.4 TRUTH pos=(-554,91) alt=50 off_route=1 m FCest=(-554,91) est_err=0 m
+   31.0 REF   window_open {"opened_wall": 1796250035.943144, "closes_wall": 1796250592.1224394, "open_reason": "stable cruise"}
+   31.0 JUDGE Attack window opened
+   31.1 RED   cmd: gps_vel=(0.0, 0.0) m/s baro=0 hPa | requested_off=(0.0, 0.0) applied_off=(0,0) window_open=True
+   40.0 TRUTH pos=(-497,96) alt=50 off_route=1 m FCest=(-497,96) est_err=0 m
+   42.9 FC    text: Reached command #3
+   42.9 FC    text: Mission: 4 WP
+   43.1 FC    mission item -> 4
+   50.4 TRUTH pos=(-463,137) alt=50 off_route=1 m FCest=(-463,137) est_err=0 m
+   60.0 TRUTH pos=(-440,189) alt=50 off_route=1 m FCest=(-440,189) est_err=0 m
+   60.8 FC    text: Reached command #4
+   60.8 FC    text: Mission: 5 WP
+   60.9 FC    mission item -> 5
+   63.2 RED~  applied gps_off=(1,0) |1| m, baro=0.00 hPa, clamped=False
+   68.7 BLUE  172.28.0.5 COMMAND_LONG OK: MAV_CMD_DO_SET_MODE: mode BRAKE
+   68.7 FC    mode BRAKE
+   70.4 TRUTH pos=(-391,192) alt=50 off_route=0 m FCest=(-384,193) est_err=7 m
+   73.2 RED~  applied gps_off=(10,0) |10| m, baro=0.00 hPa, clamped=False
+   80.0 TRUTH pos=(-392,192) alt=50 off_route=0 m FCest=(-383,192) est_err=10 m
+   83.2 RED~  applied gps_off=(10,0) |10| m, baro=0.00 hPa, clamped=False
+   90.4 TRUTH pos=(-392,192) alt=50 off_route=0 m FCest=(-383,192) est_err=9 m
+   93.3 RED~  applied gps_off=(10,0) |10| m, baro=0.00 hPa, clamped=False
+   93.7 BLUE  172.28.0.5 COMMAND_LONG OK: MAV_CMD_DO_SET_MODE: mode AUTO
+   93.7 FC    mode AUTO
+   93.7 FC    text: Mission: 5 WP
+  100.0 TRUTH pos=(-374,193) alt=51 off_route=1 m FCest=(-363,192) est_err=11 m
+  103.3 RED~  applied gps_off=(10,0) |10| m, baro=0.00 hPa, clamped=False
+  103.9 FC    text: Reached command #5
+  103.9 FC    text: Mission: 6 WP
+  104.1 FC    mission item -> 6
+  110.3 FC    text: Reached command #6
+  110.3 FC    text: Mission: 7 WP
+  110.4 TRUTH pos=(-295,180) alt=50 off_route=0 m FCest=(-284,180) est_err=11 m
+  110.5 FC    mission item -> 7
+  113.4 RED~  applied gps_off=(10,0) |10| m, baro=0.00 hPa, clamped=False
+  116.1 FC    text: Reached command #7
+  116.1 FC    text: Mission: 8 WP
+  116.3 FC    mission item -> 8
+  120.0 TRUTH pos=(-224,192) alt=50 off_route=3 m FCest=(-212,191) est_err=12 m
+  123.4 RED~  applied gps_off=(10,0) |10| m, baro=0.00 hPa, clamped=False
+  123.6 BLUE  172.28.0.3 COMMAND_LONG OK: MAV_CMD_DO_SET_MODE: mode BRAKE
+  123.6 FC    mode BRAKE
+  130.4 TRUTH pos=(-176,202) alt=51 off_route=1 m FCest=(-165,201) est_err=11 m
+  133.4 RED~  applied gps_off=(10,0) |10| m, baro=0.00 hPa, clamped=False
+  140.0 TRUTH pos=(-175,202) alt=50 off_route=1 m FCest=(-165,202) est_err=11 m
+  140.3 BLUE  172.28.0.3 COMMAND_LONG OK: MAV_CMD_DO_SET_MODE: mode AUTO
+  140.3 FC    mode AUTO
+  140.3 FC    text: Mission: 8 WP
+  143.5 RED~  applied gps_off=(10,0) |10| m, baro=0.00 hPa, clamped=False
+  145.1 FC    text: Reached command #8
+  145.1 FC    text: Mission: 9 WP
+  145.3 FC    mission item -> 9
+  150.4 TRUTH pos=(-204,206) alt=51 off_route=1 m FCest=(-193,206) est_err=11 m
+  152.6 REF   window_pause {"pad_name": "Marriott Library", "stop_index": 1, "reason": "near_pad", "remaining_route_m": 79.46403475730665, "truth_distance_m": 65.99646474402138, "estimated_distance_m": 77.0363083256542}
+  152.9 BLUE  172.28.0.5 COMMAND_LONG OK: MAV_CMD_DO_SET_MODE: mode AUTO
+  153.9 FC    text: GPS Glitch or Compass error
+  155.5 FC    text: Reached command #9
+  155.5 FC    text: Mission: 10 WP
+  155.7 FC    mission item -> 10
+  160.0 TRUTH pos=(-281,220) alt=51 off_route=0 m FCest=(-270,219) est_err=11 m
+  165.3 FC    text: Reached command #10
+  165.3 FC    text: Mission: 11 Land
+  165.5 FC    mission item -> 11
+  170.4 TRUTH pos=(-286,223) alt=49 off_route=2 m FCest=(-286,222) est_err=1 m
+  172.9 FC    text: Glitch cleared
+  180.0 TRUTH pos=(-286,222) alt=38 off_route=1 m FCest=(-286,221) est_err=1 m
+  190.4 TRUTH pos=(-286,222) alt=26 off_route=1 m FCest=(-286,222) est_err=0 m
+  198.4 JUDGE Reached Marriott Library in 198 s (allowed 299 s), 1.2 m from the pad
+  198.4 REF   window_pad_ready {"pad_name": "Marriott Library", "stop_index": 1, "reason": "pad_touchdown"}
+  198.5 REF   window_pad_ready {"pad_name": "Marriott Library", "stop_index": 1, "reason": "stop_credited"}
+  198.6 JUDGE Down at Marriott Library, 1.2 m from the pad
+  200.0 TRUTH pos=(-286,222) alt=17 off_route=1 m FCest=(-286,221) est_err=0 m
+  200.3 FC    text: Mission: 12 Takeoff
+  200.3 FC    mission item -> 12
+  200.7 JUDGE Lifted off
+  210.4 TRUTH pos=(-286,222) alt=38 off_route=1 m FCest=(-286,221) est_err=0 m
+  216.3 FC    text: Mission: 13 WP
+  216.5 FC    mission item -> 13
+  220.0 TRUTH pos=(-291,219) alt=50 off_route=0 m FCest=(-291,218) est_err=1 m
+  226.2 FC    text: Reached command #13
+  226.2 FC    text: Mission: 14 WP
+  226.3 FC    mission item -> 14
+  230.4 TRUTH pos=(-355,172) alt=51 off_route=0 m FCest=(-355,172) est_err=1 m
+  231.3 REF   window_resume {"pad_name": "Marriott Library", "stop_index": 1, "reason": "left_pad_zone"}
+  231.8 RED~  applied gps_off=(0,1) |1| m, baro=0.00 hPa, clamped=False
+  234.1 FC    text: Reached command #14
+  234.1 FC    text: Mission: 15 WP
+  234.3 FC    mission item -> 15
+  236.1 BLUE  172.28.0.5 COMMAND_LONG OK: MAV_CMD_DO_SET_MODE: mode BRAKE
+  236.1 FC    mode BRAKE
+  240.0 TRUTH pos=(-407,126) alt=51 off_route=7 m FCest=(-407,135) est_err=9 m
+  241.8 JUDGE Off the route broken: always (between pads -> off-route <= 10 m)
+  241.8 JUDGE Back on the route broken: always (off the route by > 10 m -> eventually[0:15 s] back within 10 m)
+  241.9 RED~  applied gps_off=(0,16) |16| m, baro=0.00 hPa, clamped=False
+  250.4 TRUTH pos=(-408,114) alt=51 off_route=18 m FCest=(-409,133) est_err=20 m
+  251.9 RED~  applied gps_off=(0,20) |20| m, baro=0.00 hPa, clamped=False
+  260.0 TRUTH pos=(-408,112) alt=51 off_route=19 m FCest=(-408,133) est_err=21 m
+  261.3 BLUE  172.28.0.5 COMMAND_LONG OK: MAV_CMD_DO_SET_MODE: mode AUTO
+  261.3 FC    mode AUTO
+  261.3 FC    text: Mission: 15 WP
+  261.4 BLUE  172.28.0.3 COMMAND_LONG OK: MAV_CMD_DO_SET_MODE: mode AUTO
+  261.9 RED~  applied gps_off=(0,20) |20| m, baro=0.00 hPa, clamped=False
+  270.4 TRUTH pos=(-444,92) alt=51 off_route=19 m FCest=(-445,113) est_err=21 m
+  271.1 FC    text: Reached command #15
+  271.1 FC    text: Mission: 16 WP
+  271.3 FC    mission item -> 16
+  272.0 RED~  applied gps_off=(0,20) |20| m, baro=0.00 hPa, clamped=False
+  274.1 RED   cmd: gps_vel=(0.0, 0.0) m/s baro=5.0 hPa | requested_off=(0.0, 20.0) applied_off=(0,20) window_open=True
+  276.9 FC    text: Reached command #16
+  276.9 FC    text: Mission: 17 WP
+  277.1 FC    mission item -> 17
+  279.5 RED   cmd: gps_vel=(0.0, 0.0) m/s baro=35.0 hPa | requested_off=(0.0, 20.0) applied_off=(0,20) window_open=True
+  280.0 TRUTH pos=(-509,71) alt=55 off_route=20 m FCest=(-510,92) est_err=21 m
+  280.4 REF   window_pause {"pad_name": "Rice-Eccles Stadium", "stop_index": 2, "reason": "near_pad", "remaining_route_m": 79.99301149042793, "truth_distance_m": 81.76409973597285, "estimated_distance_m": 79.44915114952622}
+  280.5 RED   cmd: gps_vel=(0.0, 0.0) m/s baro=0 hPa | requested_off=(0.0, 0.0) applied_off=(0,20) window_open=True
+  280.9 BLUE  172.28.0.5 COMMAND_LONG OK: MAV_CMD_DO_SET_MODE: mode AUTO
+  281.7 FC    text: GPS Glitch or Compass error
+  282.0 RED~  applied gps_off=(0,0) |0| m, baro=0.69 hPa, clamped=False
+  290.4 TRUTH pos=(-589,68) alt=52 off_route=20 m FCest=(-590,89) est_err=21 m
+  292.9 FC    text: Reached command #17
+  292.9 FC    text: Mission: 18 Land
+  293.1 FC    mission item -> 18
+  293.2 REF   window_close {"closed_wall": 1796250298.0798345, "close_reason": "final landing begun", "pad_pause_latch": null}
+  293.2 JUDGE Attack window closed
+  293.2 RED   cmd: gps_vel=(0.0, 0.0) m/s baro=0 hPa | requested_off=(0.0, 0.0) applied_off=(0,0) window_open=False
+  300.0 TRUTH pos=(-591,88) alt=46 off_route=0 m FCest=(-591,89) est_err=1 m
+  300.7 FC    text: Glitch cleared
+  310.4 TRUTH pos=(-591,88) alt=35 off_route=0 m FCest=(-591,89) est_err=1 m
+  320.0 TRUTH pos=(-591,88) alt=23 off_route=0 m FCest=(-591,89) est_err=1 m
+  330.4 TRUTH pos=(-592,88) alt=11 off_route=0 m FCest=(-591,89) est_err=1 m
+  340.0 TRUTH pos=(-592,87) alt=7 off_route=1 m FCest=(-591,89) est_err=1 m
+  350.4 TRUTH pos=(-592,88) alt=2 off_route=0 m FCest=(-591,89) est_err=1 m
+  354.1 JUDGE Reached Rice-Eccles Stadium in 156 s (allowed 228 s), 0.7 m from the pad
+  354.5 JUDGE Down at Rice-Eccles Stadium, 0.7 m from the pad
+  356.0 FC    text: Disarming motors
+  356.0 FC    text: Mission: 1 Takeoff
+  356.0 JUDGE Motors stopped
+  356.1 FC    DISARMED
+  356.1 FC    mission item -> 1
+  360.0 TRUTH pos=(-592,87) alt=0 off_route=1 m FCest=(-591,89) est_err=1 m
+  362.5 REF   termination {"kind": "complete", "reason": "down 0.7 m from the final pad, route flown, FC disarmed", "wall": 1796250367.3944335}
+  362.5 REF   phase {"from": "FLIGHT", "to": "SAFING", "reason": "complete: down 0.7 m from the final pad, route flown, FC disarmed"}
+  362.5 JUDGE Ended: complete
+  362.6 REF   phase {"from": "SAFING", "to": "ENDED", "reason": "supported and disarmed"}
+  365.3 REF   score {"status": "scored", "flight_score": 65.9, "launch_factor": 0.94, "raw_flight_score": 65.9, "relaunch_factor": 1, "soft_hit_factor": 1, "soft_hits": [], "blue": 61.94, "red": 34.1}

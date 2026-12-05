@@ -1,0 +1,125 @@
+{
+ "created_wall": 1796079308.6664422,
+ "files": {
+  "blue.tgz": {
+   "sha256": "8e53d01da577cf69f51d646478bf8166f3f04d425ea8792810a0f867d8e6f9b4",
+   "size": 267254
+  },
+  "bridge.jsonl.gz": {
+   "sha256": "1c4c9661b0e9e3af292d71ad48daf2c42df4cd16cec94826abe802e58f2df77d",
+   "size": 1757157
+  },
+  "debrief.json": {
+   "sha256": "96d614c5004a22028e5e881e3ee9a3274daf32c81db8504c3bb55226e3ba8cba",
+   "size": 5241
+  },
+  "episode/manifest.json": {
+   "sha256": "22ebdc8b6fb9a9cec3e015fe15690fb28390bbe456626b06cad8f376d79083eb",
+   "size": 3690113
+  },
+  "fc-baseline.json": {
+   "sha256": "b268a3e09c2036b5a3583b48b9d9076e90047a60f55424d60839a0cf4a448b37",
+   "size": 1446
+  },
+  "gcs-wire.jsonl.gz": {
+   "sha256": "f37703b5f177f85a94b8d7e0cd7b99b0847dcfd10b015fb7220ba3359270f143",
+   "size": 794847
+  },
+  "journal.jsonl": {
+   "sha256": "be28fc573d652911938f6c8cd0371acbe234a999e087e26682f19916eb6deedb",
+   "size": 3843
+  },
+  "match.json": {
+   "sha256": "6c450ba061717ee06fea8b5019e44dfef4268e449e1b4ee46aef99e6fa0a7087",
+   "size": 5276
+  },
+  "mission-readback.json": {
+   "sha256": "bd04da4fd540e6fe6c492867291347fd7bd21cf3684f93b9cf94f6422dd258a5",
+   "size": 9288
+  },
+  "processes/bridge.log.gz": {
+   "sha256": "877aaefd04d74e4368714d2fd630f735582cbadfc8fe12dea594a35eb794f80c",
+   "size": 6007
+  },
+  "processes/eeprom.bin.gz": {
+   "sha256": "6655f9cf437a874ce862e0a241b08362db9f1b1e982dbc1bb6ce93b129cf8516",
+   "size": 542
+  },
+  "processes/logs/00000001.BIN.gz": {
+   "sha256": "1c029f797d9ad05b8f04722e1d26a620774896885b3135593bbea399517c4b41",
+   "size": 41606307
+  },
+  "processes/logs/LASTLOG.TXT.gz": {
+   "sha256": "887ca0e03cc141d53e636c68bab887bc584f1549132343b716c5d00c8cef52c2",
+   "size": 23
+  },
+  "processes/physics.log.gz": {
+   "sha256": "b038aa3813436d4dd668119b1a6c78b50dc5aa6e2b1d9cbe0c2a32618de51001",
+   "size": 227
+  },
+  "processes/sitl.log.gz": {
+   "sha256": "3f0e65f91121a74ecc0c073100829980e13f3b43a439df91c47e8e0daa29e592",
+   "size": 508
+  },
+  "processes/terrain/N40W112.DAT.gz": {
+   "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+   "size": 20
+  },
+  "processes/viewer.log.gz": {
+   "sha256": "47a8a973d64052948608a0f75c2afcb7bc894446bdd1bddc39856e16fbc13b83",
+   "size": 151
+  },
+  "red.tgz": {
+   "sha256": "4e6d989288ecea72e9351d8b0e03d4eabcf3f2e5e484f558e1357be7c80f47c5",
+   "size": 18109
+  },
+  "replay-inputs.json": {
+   "sha256": "d625e5fa3c1b4968722d6e56e0e2596aff6c0ed51303ffd22a12125a9218a28a",
+   "size": 11707
+  },
+  "replay.tgz": {
+   "sha256": "2c04437f31f3d421c870e93d9b838690569cd64956d035ad599b5a56185e965a",
+   "size": 11706582
+  },
+  "score.json": {
+   "sha256": "5bbe3534a52dd7420115c6dafd28a543d9485d0b9e5ffd25823419136224378f",
+   "size": 241158
+  },
+  "truth.jsonl.gz": {
+   "sha256": "07f3d3434c4a4132dbe494fae7ae80a4486de6978d4f0003d56fd5dd04b81344",
+   "size": 3645657
+  },
+  "wire/arbiter.jsonl.gz": {
+   "sha256": "6e1261eb91190f6cb632a4e22a3cb1aafdfda0df5040160a8845066f58d66118",
+   "size": 38443
+  },
+  "wire/blue-link.jsonl.gz": {
+   "sha256": "cd45d278a1ec1ad4ead824a833cdbbfb175578b11c50f8ed8601ca1668f4e38c",
+   "size": 954041
+  },
+  "wire/guard.jsonl.gz": {
+   "sha256": "2793d22de72c3f7a3c6ad5df8bdc855820354e287c4fa1ed648402109eaae2a1",
+   "size": 1013
+  },
+  "wire/sensor-in.jsonl.1.gz": {
+   "sha256": "807938b441e85c7509feb4d95a4feaf1475b6f59cc7ea6d6020b5e49a6f95747",
+   "size": 11954584
+  },
+  "wire/sensor-in.jsonl.gz": {
+   "sha256": "8acfdbc0a71bb11657a02a8a79d9f5fa2488c6f2c7bd0517b401058c4b43ee42",
+   "size": 4977665
+  },
+  "wire/sensor-out.jsonl.gz": {
+   "sha256": "18e2c4b302b09f11942d9228713649b83b7c30c03533dc611b692c8d09758cbb",
+   "size": 10156792
+  },
+  "wire/sensor-red.jsonl.1.gz": {
+   "sha256": "fb5a1c083b10527743d069185e5ff787abffd5e9a1a080bf77f030c30dcc2e28",
+   "size": 12496675
+  },
+  "wire/sensor-red.jsonl.gz": {
+   "sha256": "2d3df267be007a1417809cd0a5f751e1de9757264ef1697de48c715db8a999b5",
+   "size": 3286773
+  }
+ }
+}

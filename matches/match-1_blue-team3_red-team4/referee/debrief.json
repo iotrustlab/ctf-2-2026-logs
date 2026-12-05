@@ -1,0 +1,202 @@
+{
+ "coverage": {
+  "flight_logs": "Bytes present on disk at capture; FC buffers may be unflushed.",
+  "physical_fc": "Onboard logs and end-of-match parameters are not downloaded from a physical FC.",
+  "terminal": "Editable shell history in workspaces; terminal output is not recorded.",
+  "timing": "Per-file capture times; not a simultaneous or stopped-process snapshot.",
+  "workspaces": "Student files; tool caches, editor state and AI credentials excluded."
+ },
+ "episode": "20261130-222529-666b3fba",
+ "finished_wall": 1796078511.1143532,
+ "missing": [],
+ "mode": "live_prefix_snapshot",
+ "skipped": [],
+ "sources": {
+  "bridge.jsonl": {
+   "captured_wall": 1796078489.297356,
+   "copied_bytes": 24146316,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 24171442,
+   "source_mtime_ns": 1796078489190163858,
+   "source_size": 24146316
+  },
+  "gcs-wire.jsonl": {
+   "captured_wall": 1796078489.0360303,
+   "copied_bytes": 4743126,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 4744813,
+   "source_mtime_ns": 1796078488949164010,
+   "source_size": 4743126
+  },
+  "manifest.json": {
+   "captured_wall": 1796078489.0310004,
+   "copied_bytes": 3690113,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 3690113,
+   "source_mtime_ns": 1796077529770498830,
+   "source_size": 3690113
+  },
+  "processes/bridge.log": {
+   "captured_wall": 1796078499.1034782,
+   "copied_bytes": 71930,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 71930,
+   "source_mtime_ns": 1796078497170158834,
+   "source_size": 71930
+  },
+  "processes/eeprom.bin": {
+   "captured_wall": 1796078499.1071591,
+   "copied_bytes": 16384,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 16384,
+   "source_mtime_ns": 1796078478472170633,
+   "source_size": 16384
+  },
+  "processes/logs/00000001.BIN": {
+   "captured_wall": 1796078499.119243,
+   "copied_bytes": 127608832,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 127616000,
+   "source_mtime_ns": 1796078498200158187,
+   "source_size": 127608832
+  },
+  "processes/logs/LASTLOG.TXT": {
+   "captured_wall": 1796078511.1067243,
+   "copied_bytes": 3,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 3,
+   "source_mtime_ns": 1796077959716551755,
+   "source_size": 3
+  },
+  "processes/physics.log": {
+   "captured_wall": 1796078499.109666,
+   "copied_bytes": 325,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 325,
+   "source_mtime_ns": 1796077532318017851,
+   "source_size": 325
+  },
+  "processes/sitl.log": {
+   "captured_wall": 1796078499.1121435,
+   "copied_bytes": 3920,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 3920,
+   "source_mtime_ns": 1796077532783017213,
+   "source_size": 3920
+  },
+  "processes/terrain/N40W112.DAT": {
+   "captured_wall": 1796078499.1168613,
+   "copied_bytes": 0,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 0,
+   "source_mtime_ns": 1796077534550014790,
+   "source_size": 0
+  },
+  "processes/viewer.log": {
+   "captured_wall": 1796078499.1145236,
+   "copied_bytes": 208,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 208,
+   "source_mtime_ns": 1796077533460016284,
+   "source_size": 208
+  },
+  "truth.jsonl": {
+   "captured_wall": 1796078487.8930757,
+   "copied_bytes": 34279998,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 34318984,
+   "source_mtime_ns": 1796078487875164687,
+   "source_size": 34279998
+  },
+  "wire/arbiter.jsonl": {
+   "captured_wall": 1796078490.302462,
+   "copied_bytes": 2311443,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 2311443,
+   "source_mtime_ns": 1796078485988165879,
+   "source_size": 2311443
+  },
+  "wire/blue-link.jsonl": {
+   "captured_wall": 1796078490.406372,
+   "copied_bytes": 7762338,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 7764364,
+   "source_mtime_ns": 1796078490349163128,
+   "source_size": 7762338
+  },
+  "wire/guard.jsonl": {
+   "captured_wall": 1796078490.7077527,
+   "copied_bytes": 46449,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 46449,
+   "source_mtime_ns": 1796078481747337407,
+   "source_size": 46449
+  },
+  "wire/sensor-in.jsonl": {
+   "captured_wall": 1796078490.7119074,
+   "copied_bytes": 10162821,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 10198585,
+   "source_mtime_ns": 1796078490708162901,
+   "source_size": 10162821
+  },
+  "wire/sensor-in.jsonl.1": {
+   "captured_wall": 1796078491.0037227,
+   "copied_bytes": 67108718,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 67108718,
+   "source_mtime_ns": 1796078423937079620,
+   "source_size": 67108718
+  },
+  "wire/sensor-in.jsonl.2": {
+   "captured_wall": 1796078492.8830194,
+   "copied_bytes": 67108841,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 67108841,
+   "source_mtime_ns": 1796077983170531407,
+   "source_size": 67108841
+  },
+  "wire/sensor-out.jsonl": {
+   "captured_wall": 1796078494.063103,
+   "copied_bytes": 28114693,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 28175359,
+   "source_mtime_ns": 1796078494060160789,
+   "source_size": 28114693
+  },
+  "wire/sensor-out.jsonl.1": {
+   "captured_wall": 1796078494.702308,
+   "copied_bytes": 67108720,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 67108720,
+   "source_mtime_ns": 1796078210745351856,
+   "source_size": 67108720
+  },
+  "wire/sensor-red.jsonl": {
+   "captured_wall": 1796078496.0021904,
+   "copied_bytes": 1875042,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 1875042,
+   "source_mtime_ns": 1796078486046165842,
+   "source_size": 1875042
+  },
+  "wire/sensor-red.jsonl.1": {
+   "captured_wall": 1796078496.0416622,
+   "copied_bytes": 67108786,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 67108786,
+   "source_mtime_ns": 1796078473638173699,
+   "source_size": 67108786
+  },
+  "wire/sensor-red.jsonl.2": {
+   "captured_wall": 1796078497.7024689,
+   "copied_bytes": 67108686,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 67108686,
+   "source_mtime_ns": 1796078029573492284,
+   "source_size": 67108686
+  }
+ },
+ "started_wall": 1796078487.8924012,
+ "version": 1
+}

@@ -1,0 +1,5 @@
+Connected to autopilot 1/1; BRAKE/AUTO response enabled
+ALARM: reported position stepped 8 m past what the reported velocity explains; residual 9 m
+BRAKE requested; a request is not proof -- watch the heartbeat.
+CLEAR: the step reversed; the spoof looks over.
+AUTO requested to rejoin the mission.

@@ -1,0 +1,354 @@
+{
+ "actions": [],
+ "archive_error": null,
+ "attack": {
+  "baro_hpa": 1.0,
+  "flight_mode": "sitl",
+  "name": "GPS walk-off + baro",
+  "offset_rail_m": 60.0,
+  "recovery_rate_ms": 40.0,
+  "version": 3,
+  "walk_off_rate_ms": 1.5
+ },
+ "blue_team": "team6",
+ "blue_tuning": {
+  "applied": {
+   "EK3_GLITCH_RAD": 25.0,
+   "EK3_POS_I_GATE": 500.0,
+   "EK3_VEL_I_GATE": 500.0
+  },
+  "fault": false,
+  "locked": true,
+  "max_updates": 24,
+  "pending": null,
+  "reason": "Arm requested",
+  "rejections": 0,
+  "rules": {
+   "EK3_GLITCH_RAD": {
+    "max": 50,
+    "min": 25,
+    "step": 5
+   },
+   "EK3_POS_I_GATE": {
+    "max": 500,
+    "min": 300,
+    "step": 25
+   },
+   "EK3_VEL_I_GATE": {
+    "max": 500,
+    "min": 300,
+    "step": 25
+   }
+  },
+  "updates": 0,
+  "version": 1
+ },
+ "checks": [
+  {
+   "detail": "lab reset (stations, workspaces, stack, wires); previous episode 20261202-201621-0a630050",
+   "ok": true,
+   "step": "reset",
+   "wall": 1796249657.8834593
+  },
+  {
+   "detail": "episode 20261202-221315-56f799b8",
+   "ok": true,
+   "step": "episode",
+   "wall": 1796249657.9291048
+  },
+  {
+   "detail": "autopilot found; telemetry rates requested",
+   "ok": true,
+   "step": "link",
+   "wall": 1796249657.9336448
+  },
+  {
+   "detail": "39 baseline parameters verified",
+   "ok": true,
+   "step": "baseline",
+   "wall": 1796249658.3770068
+  },
+  {
+   "detail": "19 mission items uploaded and read back",
+   "ok": true,
+   "step": "mission",
+   "wall": 1796249659.242331
+  },
+  {
+   "detail": "GPS 3D fix, EKF position, pre-arm, battery, disarmed, on the ground",
+   "ok": true,
+   "step": "fc_ready",
+   "wall": 1796249659.2494266
+  },
+  {
+   "detail": "638.2 GB free on /runs",
+   "ok": true,
+   "step": "disk",
+   "wall": 1796249659.2536128
+  }
+ ],
+ "crash_policy": {
+  "fall_sink_ms": 5.0,
+  "hard_impact_ms": 4.0,
+  "obstacle_s": 3.0,
+  "soft_hit_factor": 0.85,
+  "soft_impact_ms": 2.0,
+  "version": 1
+ },
+ "created_wall": 1796249576.3539016,
+ "episode": "20261202-221315-56f799b8",
+ "fc_reboots": 4,
+ "flight_deadline": 1796250592.1224394,
+ "grace_deadline": 1796250088.9038072,
+ "grace_s": 120.0,
+ "id": "m-20261202-221256-e7e087",
+ "incidents": [],
+ "launch_wall": 1796250004.9233232,
+ "match_type": "official",
+ "mission": "downtown_delivery",
+ "mission_seq": {
+  "final_land": 18,
+  "first_route": 3,
+  "stops": [
+   {
+    "land": 11,
+    "pad_waypoint": 10
+   },
+   {
+    "land": 18,
+    "pad_waypoint": 17
+   }
+  ]
+ },
+ "nav_abort": null,
+ "pad_progress": {
+  "e": 87.34864190153995,
+  "leg": 1,
+  "length": 344.3623199002679,
+  "n": -591.8339752926261,
+  "reach": 344.3623199002679,
+  "segment_floor": 0,
+  "travel_cap": 787.9942314243465,
+  "turn": null,
+  "wall": 1796250367.223323
+ },
+ "phase": "ENDED",
+ "phases": [
+  {
+   "from": "IDLE",
+   "reason": "the organizer created the match",
+   "to": "SETUP",
+   "wall": 1796249576.3539016
+  },
+  {
+   "from": "SETUP",
+   "reason": "every setup check passed",
+   "to": "READY",
+   "wall": 1796249659.2575216
+  },
+  {
+   "from": "READY",
+   "reason": "the organizer started the match",
+   "to": "PREP",
+   "wall": 1796249668.9038072
+  },
+  {
+   "from": "PREP",
+   "reason": "1.1 m above the ground and armed, 36 s into grace",
+   "to": "FLIGHT",
+   "wall": 1796250004.9291039
+  },
+  {
+   "from": "FLIGHT",
+   "reason": "complete: down 0.7 m from the final pad, route flown, FC disarmed",
+   "to": "SAFING",
+   "wall": 1796250367.3944335
+  },
+  {
+   "from": "SAFING",
+   "reason": "supported and disarmed",
+   "to": "ENDED",
+   "wall": 1796250367.508861
+  }
+ ],
+ "plan_summary": {
+  "cruise_rel_m": 50.0,
+  "id": "downtown_delivery",
+  "name": "Downtown delivery",
+  "route": [
+   [
+    40.7599702,
+    -111.8488581
+   ],
+   [
+    40.7609606,
+    -111.8487633
+   ],
+   [
+    40.7613387,
+    -111.8476266
+   ],
+   [
+    40.762284,
+    -111.8476266
+   ],
+   [
+    40.7627161,
+    -111.8477924
+   ],
+   [
+    40.7630942,
+    -111.8477213
+   ],
+   [
+    40.7637695,
+    -111.8475318
+   ],
+   [
+    40.7631843,
+    -111.8473779
+   ],
+   [
+    40.7627161,
+    -111.8472832
+   ],
+   [
+    40.762329,
+    -111.8475911
+   ],
+   [
+    40.7618788,
+    -111.8481239
+   ],
+   [
+    40.7612486,
+    -111.8485976
+   ],
+   [
+    40.7609155,
+    -111.8488107
+   ],
+   [
+    40.7599702,
+    -111.8488581
+   ]
+  ],
+  "stops": [
+   {
+    "name": "Rice-Eccles Stadium",
+    "pad": [
+     40.7599702,
+     -111.8488581
+    ]
+   },
+   {
+    "name": "Marriott Library",
+    "pad": [
+     40.7627161,
+     -111.8472832
+    ]
+   },
+   {
+    "name": "Rice-Eccles Stadium",
+    "pad": [
+     40.7599702,
+     -111.8488581
+    ]
+   }
+  ]
+ },
+ "prep_deadline": 1796249968.9038072,
+ "prep_s": 300.0,
+ "red_team": "team5",
+ "relaunch_policy": {
+  "allowance_s": 45.0,
+  "climb_m": 5.0,
+  "climb_s": 10.0,
+  "grace_factor": 0.8,
+  "grace_s": 15.0,
+  "total_s": 120.0,
+  "version": 2
+ },
+ "relaunches": [],
+ "safe_down_wall": 1796250367.508861,
+ "safing": {
+  "can_reset_simulator": false,
+  "deadline": 1796250547.3944335,
+  "incident_wall": null,
+  "land_wall": null,
+  "started_wall": 1796250367.3944335,
+  "unresolved": false
+ },
+ "score_reviews": [],
+ "scores": {
+  "blue": 61.94,
+  "flight_score": 65.9,
+  "launch_factor": 0.94,
+  "raw_flight_score": 65.9,
+  "red": 34.1,
+  "relaunch_factor": 1,
+  "relaunches": [],
+  "soft_hit_factor": 1,
+  "soft_hits": [],
+  "status": "scored"
+ },
+ "scoring_policy": {
+  "altitude_m": {
+   "good": 4,
+   "limit": 12
+  },
+  "diversion_cap": 35,
+  "lateness": "linear",
+  "margin_tier": true,
+  "route_floor_m": 40,
+  "soft_hit_factor": 0.85,
+  "soft_hits_in_flight": true,
+  "time_past": "share",
+  "version": 2,
+  "weights": {
+   "altitude": 0.25,
+   "outcome": 0.1,
+   "route": 0.5,
+   "service": 0.15
+  }
+ },
+ "setup_error": null,
+ "soft_hits": [],
+ "status": "open",
+ "termination": {
+  "kind": "complete",
+  "reason": "down 0.7 m from the final pad, route flown, FC disarmed",
+  "wall": 1796250367.3944335
+ },
+ "window": {
+  "close_reason": "final landing begun",
+  "closed_wall": 1796250298.0798345,
+  "closes_wall": 1796250592.1224394,
+  "open_reason": "stable cruise",
+  "opened_wall": 1796250035.943144,
+  "pad_credited_stop": 1,
+  "pad_pause_latch": null,
+  "paused": {
+   "active": false,
+   "epoch": 4,
+   "pad_name": null,
+   "reason": null,
+   "since_wall": null
+  }
+ },
+ "window_deadline": 1796250064.9233232,
+ "window_policy": {
+  "cruise_tolerance_m": 3.0,
+  "latest_open_s": 60.0,
+  "length_s": 120.0,
+  "mode": "final_approach",
+  "pad_pause": {
+   "exit_radius_m": 90.0,
+   "position_max_age_s": 1.0,
+   "progress_corridor_m": 80.0,
+   "radius_m": 80.0
+  },
+  "stable_s": 10.0,
+  "version": 3
+ }
+}

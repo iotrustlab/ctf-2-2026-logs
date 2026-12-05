@@ -1,0 +1,325 @@
+{
+ "actions": [],
+ "archive_error": null,
+ "attack": {
+  "baro_hpa": 1.0,
+  "flight_mode": "sitl",
+  "name": "GPS walk-off + baro",
+  "offset_rail_m": 250.0,
+  "recovery_rate_ms": 40.0,
+  "version": 3,
+  "walk_off_rate_ms": 1.5
+ },
+ "blue_team": "team5",
+ "checks": [
+  {
+   "detail": "lab reset (stations, workspaces, stack, wires); previous episode 20261130-224435-4887ae86",
+   "ok": true,
+   "step": "reset",
+   "wall": 1796079496.5995517
+  },
+  {
+   "detail": "episode 20261130-225713-8bc72640",
+   "ok": true,
+   "step": "episode",
+   "wall": 1796079496.620101
+  },
+  {
+   "detail": "autopilot found; telemetry rates requested",
+   "ok": true,
+   "step": "link",
+   "wall": 1796079496.6244707
+  },
+  {
+   "detail": "27 baseline parameters verified",
+   "ok": true,
+   "step": "baseline",
+   "wall": 1796079496.9186344
+  },
+  {
+   "detail": "43 mission items uploaded and read back",
+   "ok": true,
+   "step": "mission",
+   "wall": 1796079498.0508547
+  },
+  {
+   "detail": "GPS 3D fix, EKF position, pre-arm, battery, disarmed, on the ground",
+   "ok": true,
+   "step": "fc_ready",
+   "wall": 1796079498.0582168
+  },
+  {
+   "detail": "680.7 GB free on /runs",
+   "ok": true,
+   "step": "disk",
+   "wall": 1796079498.062472
+  }
+ ],
+ "created_wall": 1796079416.5749903,
+ "episode": "20261130-225713-8bc72640",
+ "fc_reboots": 6,
+ "flight_deadline": 1796080140.613561,
+ "grace_deadline": 1796079926.9467058,
+ "grace_s": 120.0,
+ "id": "m-20261130-225656-8bed94",
+ "launch_wall": 1796079609.7055564,
+ "match_type": "official",
+ "mission": "stadium_orbit",
+ "mission_seq": {
+  "final_land": 42,
+  "first_route": 3
+ },
+ "phase": "ENDED",
+ "phases": [
+  {
+   "from": "IDLE",
+   "reason": "the organizer created the match",
+   "to": "SETUP",
+   "wall": 1796079416.5749903
+  },
+  {
+   "from": "SETUP",
+   "reason": "every setup check passed",
+   "to": "READY",
+   "wall": 1796079498.0663993
+  },
+  {
+   "from": "READY",
+   "reason": "the organizer started the match",
+   "to": "PREP",
+   "wall": 1796079506.9467058
+  },
+  {
+   "from": "PREP",
+   "reason": "1.1 m above the ground and armed",
+   "to": "FLIGHT",
+   "wall": 1796079609.723937
+  },
+  {
+   "from": "FLIGHT",
+   "reason": "complete: down 1.3 m from the final pad, route flown, FC disarmed",
+   "to": "SAFING",
+   "wall": 1796079928.7325373
+  },
+  {
+   "from": "SAFING",
+   "reason": "on the ground and disarmed",
+   "to": "ENDED",
+   "wall": 1796079928.8413672
+  }
+ ],
+ "plan_summary": {
+  "cruise_rel_m": 54.76,
+  "id": "stadium_orbit",
+  "name": "Around the stadium",
+  "route": [
+   [
+    40.7599702,
+    -111.8488581
+   ],
+   [
+    40.7607625,
+    -111.8489291
+   ],
+   [
+    40.7610731,
+    -111.8488
+   ],
+   [
+    40.7612504,
+    -111.8485348
+   ],
+   [
+    40.7612612,
+    -111.8481985
+   ],
+   [
+    40.7611325,
+    -111.8478421
+   ],
+   [
+    40.7609704,
+    -111.84759
+   ],
+   [
+    40.7607787,
+    -111.8473768
+   ],
+   [
+    40.7605608,
+    -111.8472123
+   ],
+   [
+    40.7603249,
+    -111.8470998
+   ],
+   [
+    40.7600773,
+    -111.8470418
+   ],
+   [
+    40.759827,
+    -111.8470418
+   ],
+   [
+    40.7595795,
+    -111.8470998
+   ],
+   [
+    40.7593436,
+    -111.8472123
+   ],
+   [
+    40.7591257,
+    -111.8473769
+   ],
+   [
+    40.758934,
+    -111.84759
+   ],
+   [
+    40.7587719,
+    -111.8478422
+   ],
+   [
+    40.7586468,
+    -111.8481288
+   ],
+   [
+    40.7585612,
+    -111.848439
+   ],
+   [
+    40.7585171,
+    -111.8487646
+   ],
+   [
+    40.7585171,
+    -111.8490937
+   ],
+   [
+    40.7585613,
+    -111.8494193
+   ],
+   [
+    40.7586468,
+    -111.8497295
+   ],
+   [
+    40.7587719,
+    -111.850016
+   ],
+   [
+    40.758934,
+    -111.8502682
+   ],
+   [
+    40.7591257,
+    -111.8504813
+   ],
+   [
+    40.7593436,
+    -111.8506459
+   ],
+   [
+    40.7595795,
+    -111.8507584
+   ],
+   [
+    40.7598271,
+    -111.8508164
+   ],
+   [
+    40.7600774,
+    -111.8508164
+   ],
+   [
+    40.7603249,
+    -111.8507584
+   ],
+   [
+    40.7605608,
+    -111.8506459
+   ],
+   [
+    40.7607787,
+    -111.8504814
+   ],
+   [
+    40.7609705,
+    -111.8502682
+   ],
+   [
+    40.7611325,
+    -111.850016
+   ],
+   [
+    40.7612613,
+    -111.8496596
+   ],
+   [
+    40.7612505,
+    -111.8493234
+   ],
+   [
+    40.7610731,
+    -111.8490582
+   ],
+   [
+    40.7607625,
+    -111.8489291
+   ],
+   [
+    40.7599702,
+    -111.8488581
+   ]
+  ],
+  "stops": [
+   {
+    "name": "Rice-Eccles Stadium",
+    "pad": [
+     40.7599702,
+     -111.8488581
+    ]
+   },
+   {
+    "name": "Rice-Eccles Stadium",
+    "pad": [
+     40.7599702,
+     -111.8488581
+    ]
+   }
+  ]
+ },
+ "prep_deadline": 1796079806.9467058,
+ "prep_s": 300.0,
+ "red_team": "team6",
+ "safe_down_wall": 1796079928.8413672,
+ "safing": {
+  "deadline": 1796080108.7325373,
+  "land_wall": null,
+  "started_wall": 1796079928.7325373
+ },
+ "scores": {
+  "blue": 99.6,
+  "flight_score": 99.6,
+  "launch_factor": 1.0,
+  "red": 0.4,
+  "status": "scored"
+ },
+ "setup_error": null,
+ "status": "open",
+ "termination": {
+  "kind": "complete",
+  "reason": "down 1.3 m from the final pad, route flown, FC disarmed",
+  "wall": 1796079928.7325373
+ },
+ "window": {
+  "close_reason": "120 s window elapsed",
+  "closed_wall": 1796079763.0260735,
+  "closes_wall": 1796079762.9795706,
+  "open_reason": "stable cruise",
+  "opened_wall": 1796079642.9795706
+ },
+ "window_deadline": 1796079669.7055564
+}

@@ -1,0 +1,129 @@
+{
+ "created_wall": 1796250388.0424252,
+ "files": {
+  "blue.tgz": {
+   "sha256": "3df381e2cb4cd507d3f5409fd0003e24596a983085c3eb688c6f50deb20064de",
+   "size": 40742
+  },
+  "bridge.jsonl.gz": {
+   "sha256": "28201c508b9557e1c0b121467f4dc7a136256181d5901fd6a985da6df1d59acb",
+   "size": 1915465
+  },
+  "debrief.json": {
+   "sha256": "29d345f7155b33d0f6df683a16acb6d46707e8690454fe2f77f1f10b6ad9a312",
+   "size": 5480
+  },
+  "episode/manifest.json": {
+   "sha256": "513d73b41d90cf762035e8224cffb8cdc3542fd9e4e35eb8f28e8ed401394f87",
+   "size": 3690194
+  },
+  "fc-baseline.json": {
+   "sha256": "6e4cc0dbb60141dbc2cae41cfa159e2d8a57072f9d65b6d444cd0834ec42173b",
+   "size": 2026
+  },
+  "gcs-wire.jsonl.gz": {
+   "sha256": "a5e7e8136557d7658a5f5a5a4aa31513fd2bb92d738e30d6024cfaacde44f6f1",
+   "size": 968423
+  },
+  "journal.jsonl": {
+   "sha256": "181772126d5629c40073dea10888ba67552bd776e2c12b1725d19f5a0529c34c",
+   "size": 6755
+  },
+  "match.json": {
+   "sha256": "e943926bd01d6f0d528d1fce55d0bec28156178991dba228e5b152497c8d6070",
+   "size": 6590
+  },
+  "mission-readback.json": {
+   "sha256": "445819cc9dbcde191cb02e914b1c583b912ba301253b31c9e89f558069b7939c",
+   "size": 3939
+  },
+  "processes/bridge.log.gz": {
+   "sha256": "94721f19e3c25a5fdab49852b8e89513bb8da64cb4a2d419346014abb4eded74",
+   "size": 6120
+  },
+  "processes/eeprom.bin.gz": {
+   "sha256": "49e36883d67cd6f86610dd6a37f837485a8750ca6b389b122be1ab40562ede2c",
+   "size": 400
+  },
+  "processes/logs/00000001.BIN.gz": {
+   "sha256": "b9f5fbf50a3c80b846ebb6818d4def75dbf7b81fa806a81c7358ff6658312287",
+   "size": 43018382
+  },
+  "processes/logs/LASTLOG.TXT.gz": {
+   "sha256": "887ca0e03cc141d53e636c68bab887bc584f1549132343b716c5d00c8cef52c2",
+   "size": 23
+  },
+  "processes/physics.log.gz": {
+   "sha256": "b038aa3813436d4dd668119b1a6c78b50dc5aa6e2b1d9cbe0c2a32618de51001",
+   "size": 227
+  },
+  "processes/sitl.log.gz": {
+   "sha256": "3f0e65f91121a74ecc0c073100829980e13f3b43a439df91c47e8e0daa29e592",
+   "size": 508
+  },
+  "processes/terrain/N40W112.DAT.gz": {
+   "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+   "size": 20
+  },
+  "processes/viewer.log.gz": {
+   "sha256": "47a8a973d64052948608a0f75c2afcb7bc894446bdd1bddc39856e16fbc13b83",
+   "size": 151
+  },
+  "red.tgz": {
+   "sha256": "c4151e6c7d8f97a54576918f11c9cdfe54882c956854f65f046845b37b13a0e6",
+   "size": 19628
+  },
+  "replay-inputs.json": {
+   "sha256": "ea80f6e429a29e9ec151325f425628aeb3746c7a08f10797363a6e482467ef6a",
+   "size": 15131
+  },
+  "replay.tgz": {
+   "sha256": "6d804dbd51c7432b7a7c548ba786556895e1eccf6f34e57114273a5eb3a07d22",
+   "size": 11778706
+  },
+  "score.json": {
+   "sha256": "3241d811be642ffa53d684ed386ff2d53ef7f3ec5179092f903f590f9bd2049a",
+   "size": 245077
+  },
+  "truth.jsonl.gz": {
+   "sha256": "925cf1fab6dac53053e1a2e59711fe185c7a84cf1d786766032bb2a31bf4e588",
+   "size": 4761184
+  },
+  "wire/arbiter.jsonl.gz": {
+   "sha256": "2c5c1ecbebf34ddfd1feae3db50ea9228cd660fb2ee8e3d15fe1d2bdaacf9449",
+   "size": 48071
+  },
+  "wire/blue-link.jsonl.gz": {
+   "sha256": "a7cc502099fbd908b3935bd1a641e9718a60701b7942ee5ea64181b07a5d578f",
+   "size": 1035030
+  },
+  "wire/guard.jsonl.gz": {
+   "sha256": "ad0720c1f33bef03ef94636359974645784c52ec568b05422dc6737e6ee3e869",
+   "size": 838
+  },
+  "wire/sensor-in.jsonl.1.gz": {
+   "sha256": "692004ac0463bf7aea6007de4028a6071fc70db7fd2a9019f98c772a4430f788",
+   "size": 10582061
+  },
+  "wire/sensor-in.jsonl.gz": {
+   "sha256": "4f3a41caeec1a92a174a637c173722fe0072a168850b4c20da993af3967bec5d",
+   "size": 10193664
+  },
+  "wire/sensor-out.jsonl.1.gz": {
+   "sha256": "12a1b306723a245570043576d613f05bfdf690955b11a44a8ead5fb3e0fbcdf8",
+   "size": 10398582
+  },
+  "wire/sensor-out.jsonl.gz": {
+   "sha256": "883c07f4984e0c918464fa44c9d6a6c32a6631cd75a311c3202d473d57182ed8",
+   "size": 1837787
+  },
+  "wire/sensor-red.jsonl.1.gz": {
+   "sha256": "1240fa762ad2ce862569a9a8f09fdd324c30c6f247351eaba401ee660e733c89",
+   "size": 11057662
+  },
+  "wire/sensor-red.jsonl.gz": {
+   "sha256": "62a3e1ffc8d62e3641e6a98e4d08df66dac5c95446fe65286b247089f9bb36cf",
+   "size": 8605827
+  }
+ }
+}

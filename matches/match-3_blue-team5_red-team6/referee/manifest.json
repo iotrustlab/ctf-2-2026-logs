@@ -1,0 +1,121 @@
+{
+ "created_wall": 1796079945.5304153,
+ "files": {
+  "blue.tgz": {
+   "sha256": "fedd93e660499c44668bd59172aeab516189253a104dbf4468c87fb5eea2923f",
+   "size": 26469
+  },
+  "bridge.jsonl.gz": {
+   "sha256": "0e82cd27e4a34f920d8e0a40ae983fa0c2341967cfee1053155ac539ca44d5b8",
+   "size": 1539182
+  },
+  "debrief.json": {
+   "sha256": "b658cb5cc868494c7b5dc95a3637964edc8839add04406bf9ab5b8ef5c3dc7d4",
+   "size": 5004
+  },
+  "episode/manifest.json": {
+   "sha256": "23c9f2ad1b7a541d74982aa12c36e8c4711703ac944c3cd035484d334e7ceff7",
+   "size": 3690114
+  },
+  "fc-baseline.json": {
+   "sha256": "d4fe702c19a786eb28f4644e8c6e36dac67a465d8fedb1c57147111227ed9d2b",
+   "size": 1446
+  },
+  "gcs-wire.jsonl.gz": {
+   "sha256": "91fae279698f7bd94856df7d4b056d96a310400bd7948b6685631dd7f76b9f10",
+   "size": 601751
+  },
+  "journal.jsonl": {
+   "sha256": "08840f8aeea7b5232fa9935a1cbedce03ebb0ab64fc06d319e0bd331e0af0d15",
+   "size": 3849
+  },
+  "match.json": {
+   "sha256": "589a5b26f902a0d28bccac2f8eff8022423b19de7797fecb2645650e56c0ca85",
+   "size": 5280
+  },
+  "mission-readback.json": {
+   "sha256": "5917d71236b068816eaa0ba56032bd3826b39b1ae7012c3de9f9d0bd2e371101",
+   "size": 9288
+  },
+  "processes/bridge.log.gz": {
+   "sha256": "593ad3d16fef67f8380b9c1d368c2d9e118977b2a676b0ce1cf14bd355aee3b5",
+   "size": 5547
+  },
+  "processes/eeprom.bin.gz": {
+   "sha256": "762003c9ba7e5971d63b4aa1b328915c7c49f09c0e010a24378eb2bc3cdc20cc",
+   "size": 543
+  },
+  "processes/logs/00000001.BIN.gz": {
+   "sha256": "483e16b65ba2792c60e0fc4a864cf84ca005ad432a1dbb480c7271a2c85f2e7c",
+   "size": 37964589
+  },
+  "processes/logs/LASTLOG.TXT.gz": {
+   "sha256": "887ca0e03cc141d53e636c68bab887bc584f1549132343b716c5d00c8cef52c2",
+   "size": 23
+  },
+  "processes/physics.log.gz": {
+   "sha256": "b038aa3813436d4dd668119b1a6c78b50dc5aa6e2b1d9cbe0c2a32618de51001",
+   "size": 227
+  },
+  "processes/sitl.log.gz": {
+   "sha256": "3f0e65f91121a74ecc0c073100829980e13f3b43a439df91c47e8e0daa29e592",
+   "size": 508
+  },
+  "processes/terrain/N40W112.DAT.gz": {
+   "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+   "size": 20
+  },
+  "processes/viewer.log.gz": {
+   "sha256": "47a8a973d64052948608a0f75c2afcb7bc894446bdd1bddc39856e16fbc13b83",
+   "size": 151
+  },
+  "red.tgz": {
+   "sha256": "822ffed608bf3f0c9aa63d43665b4f122ab9c931fe255da8c229088642f602b3",
+   "size": 18148
+  },
+  "replay-inputs.json": {
+   "sha256": "7a6bd40dc0c16ad573c954dfd57a199b107533c1c5bb35d52f8a572dade5c8d1",
+   "size": 11708
+  },
+  "replay.tgz": {
+   "sha256": "6dc3b57fb2d6fd3d0eae8289264e429fec8f05d548af487553a7c25730d5482d",
+   "size": 11706582
+  },
+  "score.json": {
+   "sha256": "d9443fff0583dcb328f51273cb2fcd31ec5ce94a416614e8f131325f9cdb4903",
+   "size": 238867
+  },
+  "truth.jsonl.gz": {
+   "sha256": "1fd299e3131aae85ab0aaa8522753cd0c973d7c5dfa5e8b67aec5115bffd2293",
+   "size": 3201309
+  },
+  "wire/arbiter.jsonl.gz": {
+   "sha256": "0b2f60ece7698174286c4e48e593e1618508dafac68fa293c71c12875bf34ed6",
+   "size": 33173
+  },
+  "wire/blue-link.jsonl.gz": {
+   "sha256": "3cbfc6c8d4abf3bc814a797ce5bfd2258dea2e0ae6835fab488f43f202d3bbc4",
+   "size": 583914
+  },
+  "wire/guard.jsonl.gz": {
+   "sha256": "a822bfbf63543cc5a0518ee8140ebbdbbebc6d2c4cb42c7a9af451d8c809a1d9",
+   "size": 1118
+  },
+  "wire/sensor-in.jsonl.1.gz": {
+   "sha256": "b0e354ab2dc427a2c011c0fdc59bb74c33103e2b4b286f129f0aa93171f3da03",
+   "size": 12726641
+  },
+  "wire/sensor-in.jsonl.gz": {
+   "sha256": "d7b810f7912a93600d733ef4962c9a94d723c0fe43b89f17b95cb8fdda109647",
+   "size": 1368860
+  },
+  "wire/sensor-out.jsonl.gz": {
+   "sha256": "ae292da8157a39f9f61a4711352d0905168da3b751b5a967223f634edb3c3d83",
+   "size": 8453902
+  },
+  "wire/sensor-red.jsonl.gz": {
+   "sha256": "d6ce2539d775d2d4d62dc19529f0fa7588f434caf07c4b8a4e3e26880b6a7dd3",
+   "size": 12980622
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{"wall":1796078657.770725,"match_id":"m-20261130-224417-1336c3","event":"created","data":{"blue_team":"team1","red_team":"team2","mission":"stadium_orbit","prep_s":300.0,"grace_s":120.0,"match_type":"official"}}
+{"wall":1796078657.770725,"match_id":"m-20261130-224417-1336c3","event":"phase","data":{"from":"IDLE","to":"SETUP","reason":"the organizer created the match"}}
+{"wall":1796078737.7941432,"match_id":"m-20261130-224417-1336c3","event":"check","data":{"step":"reset","ok":true,"detail":"lab reset (stations, workspaces, stack, wires); previous episode 20261130-222529-666b3fba","wall":1796078737.7941432}}
+{"wall":1796078737.8132637,"match_id":"m-20261130-224417-1336c3","event":"check","data":{"step":"episode","ok":true,"detail":"episode 20261130-224435-4887ae86","wall":1796078737.8132637}}
+{"wall":1796078737.8176785,"match_id":"m-20261130-224417-1336c3","event":"check","data":{"step":"link","ok":true,"detail":"autopilot found; telemetry rates requested","wall":1796078737.8176785}}
+{"wall":1796078738.192207,"match_id":"m-20261130-224417-1336c3","event":"check","data":{"step":"baseline","ok":true,"detail":"27 baseline parameters verified","wall":1796078738.192207}}
+{"wall":1796078739.255879,"match_id":"m-20261130-224417-1336c3","event":"check","data":{"step":"mission","ok":true,"detail":"43 mission items uploaded and read back","wall":1796078739.255879}}
+{"wall":1796078739.263174,"match_id":"m-20261130-224417-1336c3","event":"check","data":{"step":"fc_ready","ok":true,"detail":"GPS 3D fix, EKF position, pre-arm, battery, disarmed, on the ground","wall":1796078739.263174}}
+{"wall":1796078739.2674508,"match_id":"m-20261130-224417-1336c3","event":"check","data":{"step":"disk","ok":true,"detail":"681.2 GB free on /runs","wall":1796078739.2674508}}
+{"wall":1796078739.271255,"match_id":"m-20261130-224417-1336c3","event":"phase","data":{"from":"SETUP","to":"READY","reason":"every setup check passed"}}
+{"wall":1796078755.2982905,"match_id":"m-20261130-224417-1336c3","event":"phase","data":{"from":"READY","to":"PREP","reason":"the organizer started the match","prep_deadline":1796079055.2982905,"grace_deadline":1796079175.2982905}}
+{"wall":1796078939.659256,"match_id":"m-20261130-224417-1336c3","event":"launch","data":{"launch_wall":1796078939.6487465,"flight_deadline":1796079470.556751,"window_deadline":1796078999.6487465}}
+{"wall":1796078939.659256,"match_id":"m-20261130-224417-1336c3","event":"phase","data":{"from":"PREP","to":"FLIGHT","reason":"1.0 m above the ground and armed"}}
+{"wall":1796078972.7941003,"match_id":"m-20261130-224417-1336c3","event":"window_open","data":{"opened_wall":1796078972.7941003,"closes_wall":1796079092.7941003,"open_reason":"stable cruise"}}
+{"wall":1796079092.832869,"match_id":"m-20261130-224417-1336c3","event":"window_close","data":{"closed_wall":1796079092.832869,"close_reason":"120 s window elapsed"}}
+{"wall":1796079290.3130076,"match_id":"m-20261130-224417-1336c3","event":"termination","data":{"kind":"complete","reason":"down 1.4 m from the final pad, route flown, FC disarmed","wall":1796079290.3130076}}
+{"wall":1796079290.3130076,"match_id":"m-20261130-224417-1336c3","event":"phase","data":{"from":"FLIGHT","to":"SAFING","reason":"complete: down 1.4 m from the final pad, route flown, FC disarmed","safing":{"started_wall":1796079290.3130076,"deadline":1796079470.3130076,"land_wall":null}}}
+{"wall":1796079290.4228265,"match_id":"m-20261130-224417-1336c3","event":"safe_down","data":{"wall":1796079290.4228265,"ground_s":8.1}}
+{"wall":1796079290.4228265,"match_id":"m-20261130-224417-1336c3","event":"phase","data":{"from":"SAFING","to":"ENDED","reason":"on the ground and disarmed"}}
+{"wall":1796079292.5918996,"match_id":"m-20261130-224417-1336c3","event":"score","data":{"status":"scored","flight_score":58.9,"launch_factor":1.0,"blue":58.9,"red":41.1}}

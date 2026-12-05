@@ -1,0 +1,237 @@
+# m-20261130-224417-1336c3 mission=stadium_orbit blue=team1 red=team2 type=official
+# final: {"flight_score": 58.9, "launch_factor": 1.0, "relaunch_factor": null} scores={"blue": 58.9, "flight_score": 58.9, "launch_factor": 1.0, "red": 41.1, "status": "scored"}
+# formula: 
+# stops: [{"deadline_s": 471, "deadline_wall": 1796079410.6, "flown": 1.0, "name": "Rice-Eccles Stadium", "nominal_s": 294, "off_m": 1.39, "reached_wall": 1796079282.3, "took_s": 342.7}]
+# peak applied GPS offset 15 m
+ -281.9 REF   phase {"from": "IDLE", "to": "SETUP", "reason": "the organizer created the match"}
+ -261.0 FC    mode STABILIZE
+ -261.0 FC    DISARMED
+ -260.0 FC    text: Barometer 1 calibration complete
+ -260.0 FC    text: Barometer 2 calibration complete
+ -260.0 FC    text: ArduPilot Ready
+ -260.0 FC    text: AHRS: DCM active
+ -260.0 FC    text: SensorHub: IMU using external data
+ -260.0 FC    text: SensorHub: Baro using external data
+ -260.0 FC    text: GPS 1: specified as MAV
+ -259.8 FC    text: GPS 1: detected MAV
+ -259.7 FC    text: RC7: SaveWaypoint LOW
+ -259.7 FC    mission item -> 0
+ -259.5 FC    text: SensorHub: baro recalibrated
+ -258.0 FC    text: EKF3 IMU0 initialised
+ -258.0 FC    text: AHRS: EKF3 active
+ -256.3 FC    text: EKF3 IMU0 tilt alignment complete
+ -256.2 FC    text: EKF3 IMU0 MAG0 initial yaw alignment complete
+ -248.0 FC    text: EKF3 IMU0 origin set
+ -247.9 FC    text: Field Elevation Set: 1411m
+ -220.6 FC    text: EKF3 IMU0 is using GPS
+ -200.6 FC    text: Flight plan received
+ -200.4 REF   phase {"from": "SETUP", "to": "READY", "reason": "every setup check passed"}
+ -184.4 REF   phase {"from": "READY", "to": "PREP", "reason": "the organizer started the match", "prep_deadline": 1796079055.2982905, "grace_deadline": 1796079175.2982905}
+   -4.2 BLUE  172.28.0.3 COMMAND_LONG OK: MAV_CMD_DO_SET_MODE: mode AUTO
+   -4.2 FC    mode AUTO
+   -4.2 BLUE  172.28.0.3 COMMAND_LONG OK: MAV_CMD_COMPONENT_ARM_DISARM: arm
+   -4.2 FC    text: Mission: 1 Takeoff
+   -4.2 FC    text: Arming motors
+   -4.2 FC    mission item -> 1
+   -3.8 FC    ARMED
+    0.0 JUDGE Launched
+    0.0 TRUTH pos=(-592,88) alt=1 off_route=0 m FCest=(-592,88) est_err=0 m
+    0.0 REF   launch {"launch_wall": 1796078939.6487465, "flight_deadline": 1796079470.556751, "window_deadline": 1796078999.6487465}
+    0.0 REF   phase {"from": "PREP", "to": "FLIGHT", "reason": "1.0 m above the ground and armed"}
+    1.1 FC    text: EKF3 IMU0 MAG0 in-flight yaw alignment complete
+   10.4 TRUTH pos=(-592,88) alt=26 off_route=0 m FCest=(-592,88) est_err=0 m
+   20.0 TRUTH pos=(-592,88) alt=50 off_route=0 m FCest=(-592,88) est_err=0 m
+   22.8 FC    text: Mission: 2 ChangeSpeed
+   22.8 FC    text: Mission: 3 WP
+   23.0 FC    mission item -> 3
+   30.4 TRUTH pos=(-565,87) alt=55 off_route=1 m FCest=(-565,86) est_err=0 m
+   33.1 REF   window_open {"opened_wall": 1796078972.7941003, "closes_wall": 1796079092.7941003, "open_reason": "stable cruise"}
+   33.1 JUDGE Attack window opened
+   33.2 RED   cmd: gps_vel=(0.0, 0.0) m/s baro=0 hPa | requested_off=(0.0, 0.0) applied_off=(0,0) window_open=True
+   40.0 TRUTH pos=(-507,84) alt=54 off_route=1 m FCest=(-508,83) est_err=1 m
+   40.4 FC    text: Reached command #3
+   40.4 FC    text: Mission: 4 WP
+   40.6 FC    mission item -> 4
+   46.5 FC    text: Reached command #4
+   46.5 FC    text: Mission: 5 WP
+   46.6 FC    mission item -> 5
+   50.4 TRUTH pos=(-455,111) alt=54 off_route=1 m FCest=(-456,111) est_err=1 m
+   51.7 FC    text: Reached command #5
+   51.7 FC    text: Mission: 6 WP
+   51.8 FC    mission item -> 6
+   56.8 FC    text: Reached command #6
+   56.8 FC    text: Mission: 7 WP
+   56.8 FC    mission item -> 7
+   60.0 TRUTH pos=(-457,162) alt=54 off_route=0 m FCest=(-458,162) est_err=1 m
+   62.5 FC    text: Reached command #7
+   62.5 FC    text: Mission: 8 WP
+   62.6 FC    mission item -> 8
+   67.5 FC    text: Reached command #8
+   67.5 FC    text: Mission: 9 WP
+   67.6 FC    mission item -> 9
+   70.4 TRUTH pos=(-494,206) alt=54 off_route=0 m FCest=(-494,206) est_err=1 m
+   72.5 FC    text: Reached command #9
+   72.5 FC    text: Mission: 10 WP
+   72.6 FC    mission item -> 10
+   75.9 RED   cmd: gps_vel=(2.0, 0.0) m/s baro=0 hPa | requested_off=(0.2, 0.0) applied_off=(0,0) window_open=True
+   76.2 RED~  applied gps_off=(1,0) |1| m, baro=0.00 hPa, clamped=False
+   77.6 FC    text: Reached command #10
+   77.6 FC    text: Mission: 11 WP
+   77.6 FC    mission item -> 11
+   80.0 TRUTH pos=(-545,232) alt=54 off_route=2 m FCest=(-539,232) est_err=6 m
+   83.1 FC    text: Reached command #11
+   83.1 FC    text: Mission: 12 WP
+   83.2 FC    mission item -> 12
+   83.4 RED   cmd: gps_vel=(0.0, 0.0) m/s baro=0 hPa | requested_off=(15.0, 0.0) applied_off=(11,0) window_open=True
+   86.2 RED~  applied gps_off=(15,0) |15| m, baro=0.00 hPa, clamped=False
+   88.2 FC    text: Reached command #12
+   88.2 FC    text: Mission: 13 WP
+   88.4 FC    mission item -> 13
+   90.5 TRUTH pos=(-606,242) alt=54 off_route=1 m FCest=(-593,242) est_err=13 m
+   93.3 FC    text: Reached command #13
+   93.3 FC    text: Mission: 14 WP
+   93.4 FC    mission item -> 14
+   96.3 RED~  applied gps_off=(15,0) |15| m, baro=0.00 hPa, clamped=False
+   98.3 FC    text: Reached command #14
+   98.3 FC    text: Mission: 15 WP
+   98.4 FC    mission item -> 15
+  100.1 TRUTH pos=(-659,234) alt=54 off_route=6 m FCest=(-646,234) est_err=13 m
+  103.4 FC    text: Reached command #15
+  103.4 FC    text: Mission: 16 WP
+  103.4 FC    mission item -> 16
+  106.3 RED~  applied gps_off=(15,0) |15| m, baro=0.00 hPa, clamped=False
+  107.4 JUDGE Off the route broken: always (between pads -> off-route <= 10 m)
+  107.4 JUDGE Back on the route broken: always (off the route by > 10 m -> eventually[0:15 s] back within 10 m)
+  108.4 FC    text: Reached command #16
+  108.4 FC    text: Mission: 17 WP
+  108.4 FC    mission item -> 17
+  110.5 TRUTH pos=(-710,207) alt=54 off_route=11 m FCest=(-696,207) est_err=14 m
+  113.4 FC    text: Reached command #17
+  113.4 FC    text: Mission: 18 WP
+  113.6 FC    mission item -> 18
+  116.3 RED~  applied gps_off=(15,0) |15| m, baro=0.00 hPa, clamped=False
+  118.5 FC    text: Reached command #18
+  118.5 FC    text: Mission: 19 WP
+  118.6 FC    mission item -> 19
+  120.1 TRUTH pos=(-744,168) alt=54 off_route=14 m FCest=(-731,167) est_err=13 m
+  123.5 FC    text: Reached command #19
+  123.5 FC    text: Mission: 20 WP
+  123.6 FC    mission item -> 20
+  126.3 RED~  applied gps_off=(15,0) |15| m, baro=0.00 hPa, clamped=False
+  128.5 FC    text: Reached command #20
+  128.5 FC    text: Mission: 21 WP
+  128.6 FC    mission item -> 21
+  130.5 TRUTH pos=(-765,114) alt=54 off_route=15 m FCest=(-752,114) est_err=13 m
+  133.5 FC    text: Reached command #21
+  133.5 FC    text: Mission: 22 WP
+  133.6 FC    mission item -> 22
+  136.4 RED~  applied gps_off=(15,0) |15| m, baro=0.00 hPa, clamped=False
+  138.6 FC    text: Reached command #22
+  138.6 FC    text: Mission: 23 WP
+  138.6 FC    mission item -> 23
+  140.1 TRUTH pos=(-766,61) alt=54 off_route=14 m FCest=(-754,61) est_err=13 m
+  143.6 FC    text: Reached command #23
+  143.6 FC    text: Mission: 24 WP
+  143.6 FC    mission item -> 24
+  146.4 RED~  applied gps_off=(15,0) |15| m, baro=0.00 hPa, clamped=False
+  147.7 RED   cmd: gps_vel=(-3.5, 3.5) m/s baro=0 hPa | requested_off=(14.3, 0.7) applied_off=(15,0) window_open=True
+  148.6 FC    text: Reached command #24
+  148.6 FC    text: Mission: 25 WP
+  148.6 FC    mission item -> 25
+  150.5 TRUTH pos=(-746,5) alt=54 off_route=10 m FCest=(-737,8) est_err=9 m
+  151.9 RED   cmd: gps_vel=(-3.0, 3.0) m/s baro=0 hPa | requested_off=(0.0, 15.0) applied_off=(10,5) window_open=True
+  152.0 RED   cmd: gps_vel=(0.0, 0.0) m/s baro=0 hPa | requested_off=(0.0, 15.0) applied_off=(10,5) window_open=True
+  153.2 REF   window_close {"closed_wall": 1796079092.832869, "close_reason": "120 s window elapsed"}
+  153.2 JUDGE Attack window closed
+  153.2 RED   cmd: gps_vel=(0.0, 0.0) m/s baro=0 hPa | requested_off=(0.0, 15.0) applied_off=(9,6) window_open=False
+  153.4 BLUE  172.28.0.5 COMMAND_LONG OK: MAV_CMD_DO_SET_MODE: mode BRAKE
+  153.4 FC    mode BRAKE
+  154.5 FC    text: GPS Glitch or Compass error
+  160.1 TRUTH pos=(-731,-19) alt=54 off_route=10 m FCest=(-723,-14) est_err=9 m
+  170.5 TRUTH pos=(-730,-19) alt=54 off_route=10 m FCest=(-733,-19) est_err=3 m
+  173.4 FC    text: Glitch cleared
+  179.4 BLUE  172.28.0.3 COMMAND_LONG OK: MAV_CMD_DO_SET_MODE: mode AUTO
+  179.4 FC    mode AUTO
+  179.4 FC    text: Mission: 25 WP
+  180.1 TRUTH pos=(-731,-19) alt=55 off_route=10 m FCest=(-733,-19) est_err=3 m
+  186.2 FC    text: Reached command #25
+  186.2 FC    text: Mission: 26 WP
+  186.2 FC    mission item -> 26
+  190.5 TRUTH pos=(-713,-22) alt=54 off_route=1 m FCest=(-716,-22) est_err=3 m
+  192.7 FC    text: Reached command #26
+  192.7 FC    text: Mission: 27 WP
+  192.8 FC    mission item -> 27
+  197.9 FC    text: Reached command #27
+  197.9 FC    text: Mission: 28 WP
+  198.0 FC    mission item -> 28
+  200.1 TRUTH pos=(-674,-54) alt=54 off_route=1 m FCest=(-677,-54) est_err=3 m
+  203.0 FC    text: Reached command #28
+  203.0 FC    text: Mission: 29 WP
+  203.0 FC    mission item -> 29
+  208.0 FC    text: Reached command #29
+  208.0 FC    text: Mission: 30 WP
+  208.0 FC    mission item -> 30
+  210.5 TRUTH pos=(-621,-74) alt=54 off_route=1 m FCest=(-624,-74) est_err=2 m
+  213.0 FC    text: Reached command #30
+  213.0 FC    text: Mission: 31 WP
+  213.2 FC    mission item -> 31
+  218.1 FC    text: Reached command #31
+  218.1 FC    text: Mission: 32 WP
+  218.2 FC    mission item -> 32
+  220.1 TRUTH pos=(-568,-75) alt=54 off_route=0 m FCest=(-570,-74) est_err=2 m
+  223.1 FC    text: Reached command #32
+  223.1 FC    text: Mission: 33 WP
+  223.2 FC    mission item -> 33
+  228.1 FC    text: Reached command #33
+  228.1 FC    text: Mission: 34 WP
+  228.2 FC    mission item -> 34
+  230.5 TRUTH pos=(-514,-56) alt=54 off_route=1 m FCest=(-516,-55) est_err=2 m
+  233.2 FC    text: Reached command #34
+  233.2 FC    text: Mission: 35 WP
+  233.2 FC    mission item -> 35
+  238.2 FC    text: Reached command #35
+  238.2 FC    text: Mission: 36 WP
+  238.2 FC    mission item -> 36
+  240.1 TRUTH pos=(-473,-23) alt=54 off_route=1 m FCest=(-475,-22) est_err=2 m
+  243.2 FC    text: Reached command #36
+  243.2 FC    text: Mission: 37 WP
+  243.2 FC    mission item -> 37
+  248.8 FC    text: Reached command #37
+  248.8 FC    text: Mission: 38 WP
+  248.8 FC    mission item -> 38
+  250.5 TRUTH pos=(-448,30) alt=54 off_route=1 m FCest=(-450,32) est_err=2 m
+  253.9 FC    text: Reached command #38
+  253.9 FC    text: Mission: 39 WP
+  254.0 FC    mission item -> 39
+  259.0 FC    text: Reached command #39
+  259.0 FC    text: Mission: 40 WP
+  259.2 FC    mission item -> 40
+  260.1 TRUTH pos=(-475,74) alt=54 off_route=1 m FCest=(-477,74) est_err=2 m
+  260.6 BLUE  172.28.0.5 COMMAND_LONG OK: MAV_CMD_DO_SET_MODE: mode AUTO
+  264.7 FC    text: Reached command #40
+  264.7 FC    text: Mission: 41 WP
+  264.8 FC    mission item -> 41
+  270.6 TRUTH pos=(-548,86) alt=54 off_route=1 m FCest=(-552,86) est_err=3 m
+  278.8 FC    text: Reached command #41
+  278.8 FC    text: Mission: 42 Land
+  278.8 FC    mission item -> 42
+  280.2 TRUTH pos=(-592,89) alt=54 off_route=1 m FCest=(-594,89) est_err=2 m
+  290.6 TRUTH pos=(-591,89) alt=45 off_route=1 m FCest=(-593,89) est_err=2 m
+  300.2 TRUTH pos=(-592,90) alt=34 off_route=2 m FCest=(-593,89) est_err=2 m
+  310.6 TRUTH pos=(-592,90) alt=22 off_route=2 m FCest=(-593,89) est_err=2 m
+  320.2 TRUTH pos=(-591,90) alt=11 off_route=2 m FCest=(-593,89) est_err=2 m
+  330.6 TRUTH pos=(-591,89) alt=6 off_route=1 m FCest=(-593,89) est_err=2 m
+  340.2 TRUTH pos=(-591,89) alt=1 off_route=1 m FCest=(-593,89) est_err=2 m
+  342.7 JUDGE Down at Rice-Eccles Stadium, 1.4 m from the pad
+  342.7 JUDGE Reached Rice-Eccles Stadium in 343 s (allowed 471 s), 1.4 m from the pad
+  344.2 JUDGE Motors stopped
+  344.2 FC    text: Disarming motors
+  344.2 FC    text: Mission: 1 Takeoff
+  344.2 FC    DISARMED
+  344.2 FC    mission item -> 1
+  350.6 TRUTH pos=(-591,89) alt=0 off_route=1 m FCest=(-594,89) est_err=3 m
+  350.7 REF   termination {"kind": "complete", "reason": "down 1.4 m from the final pad, route flown, FC disarmed", "wall": 1796079290.3130076}
+  350.7 REF   phase {"from": "FLIGHT", "to": "SAFING", "reason": "complete: down 1.4 m from the final pad, route flown, FC disarmed"}
+  350.7 JUDGE Ended: complete
+  350.8 REF   phase {"from": "SAFING", "to": "ENDED", "reason": "on the ground and disarmed"}
+  352.9 REF   score {"status": "scored", "flight_score": 58.9, "launch_factor": 1.0, "blue": 58.9, "red": 41.1}

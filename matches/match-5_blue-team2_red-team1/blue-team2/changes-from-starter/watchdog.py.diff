@@ -1,0 +1,11 @@
+--- starter/blue/watchdog.py
++++ blue-team2/blue/watchdog.py
+@@ -70,7 +70,7 @@
+     (Observer.cross_check) is a sturdier detector, and your work.
+     """
+ 
+-    def __init__(self, step_m=8.0, clear_m=4.0, leak_s=180.0):
++    def __init__(self, step_m=1.5, clear_m=4.0, leak_s=180.0):
+         self.step_m, self.clear_m, self.leak_s = step_m, clear_m, leak_s
+         self.res_n = self.res_e = 0.0
+         self.last = None

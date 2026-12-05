@@ -1,0 +1,178 @@
+{
+ "coverage": {
+  "flight_logs": "Bytes present on disk at capture; FC buffers may be unflushed.",
+  "physical_fc": "Onboard logs and end-of-match parameters are not downloaded from a physical FC.",
+  "terminal": "Editable shell history in workspaces; terminal output is not recorded.",
+  "timing": "Per-file capture times; not a simultaneous or stopped-process snapshot.",
+  "workspaces": "Student files; tool caches, editor state and AI credentials excluded."
+ },
+ "episode": "20261130-224435-4887ae86",
+ "finished_wall": 1796079308.6499412,
+ "missing": [],
+ "mode": "live_prefix_snapshot",
+ "skipped": [],
+ "sources": {
+  "bridge.jsonl": {
+   "captured_wall": 1796079293.50132,
+   "copied_bytes": 15526187,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 15542897,
+   "source_mtime_ns": 1796079293345658967,
+   "source_size": 15526187
+  },
+  "gcs-wire.jsonl": {
+   "captured_wall": 1796079293.3075664,
+   "copied_bytes": 2918402,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 2918542,
+   "source_mtime_ns": 1796079293274659104,
+   "source_size": 2918402
+  },
+  "manifest.json": {
+   "captured_wall": 1796079293.3025272,
+   "copied_bytes": 3690113,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 3690113,
+   "source_mtime_ns": 1796078675065050560,
+   "source_size": 3690113
+  },
+  "processes/bridge.log": {
+   "captured_wall": 1796079300.3123534,
+   "copied_bytes": 47544,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 47544,
+   "source_mtime_ns": 1796079300262645648,
+   "source_size": 47544
+  },
+  "processes/eeprom.bin": {
+   "captured_wall": 1796079300.3156145,
+   "copied_bytes": 16384,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 16384,
+   "source_mtime_ns": 1796079283309678504,
+   "source_size": 16384
+  },
+  "processes/logs/00000001.BIN": {
+   "captured_wall": 1796079300.327396,
+   "copied_bytes": 86851584,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 86856192,
+   "source_mtime_ns": 1796079298811648432,
+   "source_size": 86851584
+  },
+  "processes/logs/LASTLOG.TXT": {
+   "captured_wall": 1796079308.6425054,
+   "copied_bytes": 3,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 3,
+   "source_mtime_ns": 1796078935443902370,
+   "source_size": 3
+  },
+  "processes/physics.log": {
+   "captured_wall": 1796079300.3180997,
+   "copied_bytes": 325,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 325,
+   "source_mtime_ns": 1796078677490049131,
+   "source_size": 325
+  },
+  "processes/sitl.log": {
+   "captured_wall": 1796079300.320489,
+   "copied_bytes": 3920,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 3920,
+   "source_mtime_ns": 1796078678084048782,
+   "source_size": 3920
+  },
+  "processes/terrain/N40W112.DAT": {
+   "captured_wall": 1796079300.3250906,
+   "copied_bytes": 0,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 0,
+   "source_mtime_ns": 1796078679704047829,
+   "source_size": 0
+  },
+  "processes/viewer.log": {
+   "captured_wall": 1796079300.3227873,
+   "copied_bytes": 208,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 208,
+   "source_mtime_ns": 1796078678636048457,
+   "source_size": 208
+  },
+  "truth.jsonl": {
+   "captured_wall": 1796079292.6082196,
+   "copied_bytes": 22046653,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 22070198,
+   "source_mtime_ns": 1796079292592660424,
+   "source_size": 22046653
+  },
+  "wire/arbiter.jsonl": {
+   "captured_wall": 1796079294.3033953,
+   "copied_bytes": 1581779,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 1581779,
+   "source_mtime_ns": 1796079290715664063,
+   "source_size": 1581779
+  },
+  "wire/blue-link.jsonl": {
+   "captured_wall": 1796079294.3156362,
+   "copied_bytes": 6712897,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 6714258,
+   "source_mtime_ns": 1796079294274657171,
+   "source_size": 6712897
+  },
+  "wire/guard.jsonl": {
+   "captured_wall": 1796079294.507091,
+   "copied_bytes": 19233,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 19233,
+   "source_mtime_ns": 1796079200274515133,
+   "source_size": 19233
+  },
+  "wire/sensor-in.jsonl": {
+   "captured_wall": 1796079294.509631,
+   "copied_bytes": 23822286,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 23909754,
+   "source_mtime_ns": 1796079294507656721,
+   "source_size": 23822286
+  },
+  "wire/sensor-in.jsonl.1": {
+   "captured_wall": 1796079295.205227,
+   "copied_bytes": 67108806,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 67108806,
+   "source_mtime_ns": 1796079133302795066,
+   "source_size": 67108806
+  },
+  "wire/sensor-out.jsonl": {
+   "captured_wall": 1796079296.7036529,
+   "copied_bytes": 61240091,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 61391603,
+   "source_mtime_ns": 1796079296700652492,
+   "source_size": 61240091
+  },
+  "wire/sensor-red.jsonl": {
+   "captured_wall": 1796079298.303636,
+   "copied_bytes": 15594960,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 15594960,
+   "source_mtime_ns": 1796079290746484415,
+   "source_size": 15594960
+  },
+  "wire/sensor-red.jsonl.1": {
+   "captured_wall": 1796079298.7058473,
+   "copied_bytes": 67108765,
+   "omitted_tail_bytes": 0,
+   "size_after_capture": 67108765,
+   "source_mtime_ns": 1796079184424767869,
+   "source_size": 67108765
+  }
+ },
+ "started_wall": 1796079292.6077383,
+ "version": 1
+}

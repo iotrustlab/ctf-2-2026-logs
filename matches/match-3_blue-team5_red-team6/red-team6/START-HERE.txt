@@ -1,0 +1,18 @@
+Red terminal.
+
+The sensor wire forwards clean until you attack. In a match you sit on the
+sensor bus and can spoof the GPS navigation solution and the barometer. A
+real GPS spoof moves position AND velocity together -- that coherence is what
+makes it hard to catch. Launch an attack by running attack.py:
+  python red/attack.py gps spoof --north 40 --rate 1.0  coherent walk-off
+  python red/attack.py gps step  --north 20             naive on-ramp (detectable)
+  python red/attack.py baro --hpa -1                     bias the barometer
+  python red/attack.py stop                              stop attacking
+  python red/attack.py status                            window open? what got through?
+
+The `step` on-ramp slews an offset while velocity stays honest: detectable
+and easy to catch. Build your own attack across the surfaces with the spoofer
+kit -- import red/spoofer.py, or rewrite red/mitm.py, then run it again.
+Editor:  /red/ide  (VS Code on /workspace), or edit right here.
+AI help: run `claude` or `codex` (sign in with your own account).
+Rules: /opt/surfaces.md.
